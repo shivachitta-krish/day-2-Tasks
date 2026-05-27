@@ -1,0 +1,10 @@
+Git is a tool used to save and manage changes in computer programs or files. It helps developers keep track of their work step by step. If a mistake happens, Git allows them to return to an older version easily. It also helps many people work on the same project without confusion.
+
+[GitHub](https://github.com?utm_source=chatgpt.com) is a website where Git projects are stored online. Developers use GitHub to upload, share, and work together on projects from anywhere. It is commonly used for teamwork and open-source projects.
+
+In simple words:
+
+* Git = tool to track changes in code
+* GitHub = website to store and share code online
+
+Both are very useful in software development and teamwork.

@@ -1,0 +1,22 @@
+## Uses of Git
+
+1. **Tracks Changes**
+   Git keeps a record of all changes made in files or programs.
+
+2. **Backup of Code**
+   Previous versions of the project are saved, so lost work can be recovered.
+
+3. **Team Collaboration**
+   Many developers can work on the same project together.
+
+4. **Error Recovery**
+   If mistakes occur, developers can return to an older working version.
+
+5. **Branching**
+   Developers can create separate branches to test new features safely.
+
+6. **Project Management**
+   Helps organize and manage software projects efficiently.
+
+7. **Supports Open-Source Projects**
+   Widely used for sharing and improving projects online through [GitHub](https://github.com?utm_source=chatgpt.com).
